@@ -1,0 +1,125 @@
+{
+ "date": "2026-12-03 15:22",
+ "host": "PC",
+ "os": "Linux",
+ "device": "/dev/sda (sat)",
+ "metrics": {
+  "date": "2026-12-03 15:22",
+  "host": "PC",
+  "os": "Linux",
+  "device": "/dev/sda (sat)",
+  "model": "Samsung SSD 870 EVO 500GB",
+  "serial": "S5Y1NF0R407432T",
+  "protocol": "ATA",
+  "health": "PASSED",
+  "temp_c": 31,
+  "power_on_h": 7327,
+  "power_cycles": 676,
+  "unsafe_shutdowns": 34,
+  "wear_pct": 2,
+  "spare_pct": null,
+  "written_gib": 24835,
+  "read_gib": 8244,
+  "realloc": 0,
+  "pending": null,
+  "uncorrectable": null,
+  "reported_uncorrect": 0,
+  "crc_errors": 0,
+  "media_errors": null,
+  "error_log": 0,
+  "critical_warning": null,
+  "selftest": "нет"
+ },
+ "attrs": {
+  "5": {
+   "name": "Reallocated_Sector_Ct",
+   "value": 100,
+   "raw": 0,
+   "when_failed": ""
+  },
+  "9": {
+   "name": "Power_On_Hours",
+   "value": 98,
+   "raw": 7327,
+   "when_failed": ""
+  },
+  "12": {
+   "name": "Power_Cycle_Count",
+   "value": 99,
+   "raw": 676,
+   "when_failed": ""
+  },
+  "177": {
+   "name": "Wear_Leveling_Count",
+   "value": 97,
+   "raw": 65,
+   "when_failed": ""
+  },
+  "179": {
+   "name": "Used_Rsvd_Blk_Cnt_Tot",
+   "value": 100,
+   "raw": 0,
+   "when_failed": ""
+  },
+  "181": {
+   "name": "Program_Fail_Cnt_Total",
+   "value": 100,
+   "raw": 0,
+   "when_failed": ""
+  },
+  "182": {
+   "name": "Erase_Fail_Count_Total",
+   "value": 100,
+   "raw": 0,
+   "when_failed": ""
+  },
+  "183": {
+   "name": "Runtime_Bad_Block",
+   "value": 100,
+   "raw": 0,
+   "when_failed": ""
+  },
+  "187": {
+   "name": "Uncorrectable_Error_Cnt",
+   "value": 100,
+   "raw": 0,
+   "when_failed": ""
+  },
+  "190": {
+   "name": "Airflow_Temperature_Cel",
+   "value": 69,
+   "raw": 31,
+   "when_failed": ""
+  },
+  "195": {
+   "name": "ECC_Error_Rate",
+   "value": 200,
+   "raw": 0,
+   "when_failed": ""
+  },
+  "199": {
+   "name": "CRC_Error_Count",
+   "value": 100,
+   "raw": 0,
+   "when_failed": ""
+  },
+  "235": {
+   "name": "POR_Recovery_Count",
+   "value": 99,
+   "raw": 34,
+   "when_failed": ""
+  },
+  "241": {
+   "name": "Total_LBAs_Written",
+   "value": 99,
+   "raw": 52082016632,
+   "when_failed": ""
+  },
+  "252": {
+   "name": "Unknown_Attribute",
+   "value": 100,
+   "raw": 92,
+   "when_failed": ""
+  }
+ }
+}

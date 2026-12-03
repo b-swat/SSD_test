@@ -1,0 +1,7 @@
+date,host,os,device,model,serial,protocol,health,temp_c,power_on_h,power_cycles,unsafe_shutdowns,wear_pct,spare_pct,written_gib,read_gib,realloc,pending,uncorrectable,reported_uncorrect,crc_errors,media_errors,error_log,critical_warning,selftest
+2026-12-03 10:55,PC,Linux,/dev/sdb (sat),PLEXTOR PX-128M5S,P02411115489,ATA,PASSED,,370,1185,107,0,,2293,2036,0,,0,0,0,,0,,нет
+2026-12-03 10:56,PC,Linux,/dev/sdb (sat),PLEXTOR PX-128M5S,P02411115489,ATA,PASSED,,370,1185,107,0,,2293,2036,0,,0,0,0,,0,,нет
+2026-12-03 11:03,PC,Linux,/dev/sdb (sat),PLEXTOR PX-128M5S,P02411115489,ATA,PASSED,,370,1185,107,0,,2293,2036,0,,0,0,0,,0,,нет
+2026-12-03 12:52,PC,Linux,/dev/sdb (sat),PLEXTOR PX-128M5S,P02411115489,ATA,PASSED,,370,1185,107,0,,2293,2036,0,,0,0,0,,0,,нет
+2026-12-03 14:42,PC,Linux,/dev/sdb (sat),PLEXTOR PX-128M5S,P02411115489,ATA,PASSED,,370,1185,107,0,,2293,2036,0,,0,0,0,,0,,нет
+2026-12-03 15:22,PC,Linux,/dev/sdb (sat),PLEXTOR PX-128M5S,P02411115489,ATA,PASSED,,370,1185,107,0,,2293,2036,0,,0,0,0,,0,,нет

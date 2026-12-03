@@ -1,0 +1,7 @@
+date,host,os,device,model,serial,protocol,health,temp_c,power_on_h,power_cycles,unsafe_shutdowns,wear_pct,spare_pct,written_gib,read_gib,realloc,pending,uncorrectable,reported_uncorrect,crc_errors,media_errors,error_log,critical_warning,selftest
+2026-12-03 10:55,PC,Linux,/dev/nvme1 (nvme),Samsung SSD 970 EVO 500GB,S5H7NS0NA50450D,NVMe,PASSED,36,1322,1263,94,0,100,3359,4730,,,,,,0,2259,0,нет
+2026-12-03 10:56,PC,Linux,/dev/nvme1 (nvme),Samsung SSD 970 EVO 500GB,S5H7NS0NA50450D,NVMe,PASSED,36,1322,1263,94,0,100,3359,4730,,,,,,0,2259,0,нет
+2026-12-03 11:03,PC,Linux,/dev/nvme1 (nvme),Samsung SSD 970 EVO 500GB,S5H7NS0NA50450D,NVMe,PASSED,36,1322,1263,94,0,100,3359,4730,,,,,,0,2259,0,нет
+2026-12-03 12:52,PC,Linux,/dev/nvme1 (nvme),Samsung SSD 970 EVO 500GB,S5H7NS0NA50450D,NVMe,PASSED,37,1322,1263,94,0,100,3359,4730,,,,,,0,2259,0,нет
+2026-12-03 14:42,PC,Linux,/dev/nvme1 (nvme),Samsung SSD 970 EVO 500GB,S5H7NS0NA50450D,NVMe,PASSED,37,1322,1263,94,0,100,3359,4730,,,,,,0,2259,0,нет
+2026-12-03 15:22,PC,Linux,/dev/nvme1 (nvme),Samsung SSD 970 EVO 500GB,S5H7NS0NA50450D,NVMe,PASSED,37,1322,1263,94,0,100,3359,4730,,,,,,0,2259,0,нет

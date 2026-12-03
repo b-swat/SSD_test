@@ -1,0 +1,7 @@
+date,host,os,device,model,serial,protocol,health,temp_c,power_on_h,power_cycles,unsafe_shutdowns,wear_pct,spare_pct,written_gib,read_gib,realloc,pending,uncorrectable,reported_uncorrect,crc_errors,media_errors,error_log,critical_warning,selftest
+2026-12-03 10:55,PC,Linux,/dev/sda (sat),Samsung SSD 870 EVO 500GB,S5Y1NF0R407432T,ATA,PASSED,31,7322,676,34,2,,24811,8231,0,,,0,0,,0,,нет
+2026-12-03 10:56,PC,Linux,/dev/sda (sat),Samsung SSD 870 EVO 500GB,S5Y1NF0R407432T,ATA,PASSED,31,7322,676,34,2,,24811,8231,0,,,0,0,,0,,нет
+2026-12-03 11:03,PC,Linux,/dev/sda (sat),Samsung SSD 870 EVO 500GB,S5Y1NF0R407432T,ATA,PASSED,31,7322,676,34,2,,24811,8231,0,,,0,0,,0,,нет
+2026-12-03 12:52,PC,Linux,/dev/sda (sat),Samsung SSD 870 EVO 500GB,S5Y1NF0R407432T,ATA,PASSED,32,7324,676,34,2,,24824,8238,0,,,0,0,,0,,нет
+2026-12-03 14:42,PC,Linux,/dev/sda (sat),Samsung SSD 870 EVO 500GB,S5Y1NF0R407432T,ATA,PASSED,30,7326,676,34,2,,24833,8244,0,,,0,0,,0,,нет
+2026-12-03 15:22,PC,Linux,/dev/sda (sat),Samsung SSD 870 EVO 500GB,S5Y1NF0R407432T,ATA,PASSED,31,7327,676,34,2,,24835,8244,0,,,0,0,,0,,нет

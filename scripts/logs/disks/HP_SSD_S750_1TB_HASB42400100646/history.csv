@@ -1,0 +1,7 @@
+date,host,os,device,model,serial,protocol,health,temp_c,power_on_h,power_cycles,unsafe_shutdowns,wear_pct,spare_pct,written_gib,read_gib,realloc,pending,uncorrectable,reported_uncorrect,crc_errors,media_errors,error_log,critical_warning,selftest
+2026-12-03 10:55,PC,Linux,/dev/sdc (sat),HP SSD S750 1TB,HASB42400100646,ATA,PASSED,33,3765,722,95,0,,1985,1903,1,1,1,,0,,0,,идёт (осталось 80%)
+2026-12-03 10:56,PC,Linux,/dev/sdc (sat),HP SSD S750 1TB,HASB42400100646,ATA,PASSED,34,3765,722,95,0,,1985,1903,1,1,1,,0,,0,,идёт (осталось 70%)
+2026-12-03 11:03,PC,Linux,/dev/sdc (sat),HP SSD S750 1TB,HASB42400100646,ATA,PASSED,30,3766,722,95,0,,1985,1903,1,1,1,,0,,0,,Extended offline: Aborted by host
+2026-12-03 12:52,PC,Linux,/dev/sdc (sat),HP SSD S750 1TB,HASB42400100646,ATA,PASSED,39,3767,722,95,0,,2939,1903,1,1,1,,0,,0,,Extended offline: Aborted by host
+2026-12-03 14:42,PC,Linux,/dev/sdc (sat),HP SSD S750 1TB,HASB42400100646,ATA,PASSED,29,3769,722,95,0,,2939,1903,1,1,1,,0,,0,,Extended offline: Aborted by host
+2026-12-03 15:22,PC,Linux,/dev/sdc (sat),HP SSD S750 1TB,HASB42400100646,ATA,PASSED,33,3770,722,95,0,,2939,1903,1,1,1,,0,,0,,идёт (осталось 80%)

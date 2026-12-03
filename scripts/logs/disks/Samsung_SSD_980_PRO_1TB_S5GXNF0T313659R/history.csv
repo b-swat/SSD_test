@@ -1,0 +1,7 @@
+date,host,os,device,model,serial,protocol,health,temp_c,power_on_h,power_cycles,unsafe_shutdowns,wear_pct,spare_pct,written_gib,read_gib,realloc,pending,uncorrectable,reported_uncorrect,crc_errors,media_errors,error_log,critical_warning,selftest
+2026-12-03 10:55,PC,Linux,/dev/nvme0 (nvme),Samsung SSD 980 PRO 1TB,S5GXNF0T313659R,NVMe,PASSED,41,1452,955,70,0,100,5673,8931,,,,,,0,0,0,нет
+2026-12-03 10:56,PC,Linux,/dev/nvme0 (nvme),Samsung SSD 980 PRO 1TB,S5GXNF0T313659R,NVMe,PASSED,41,1452,955,70,0,100,5673,8931,,,,,,0,0,0,нет
+2026-12-03 11:03,PC,Linux,/dev/nvme0 (nvme),Samsung SSD 980 PRO 1TB,S5GXNF0T313659R,NVMe,PASSED,40,1452,955,70,0,100,5673,8931,,,,,,0,0,0,нет
+2026-12-03 12:52,PC,Linux,/dev/nvme0 (nvme),Samsung SSD 980 PRO 1TB,S5GXNF0T313659R,NVMe,PASSED,41,1452,955,70,0,100,5673,8931,,,,,,0,0,0,нет
+2026-12-03 14:42,PC,Linux,/dev/nvme0 (nvme),Samsung SSD 980 PRO 1TB,S5GXNF0T313659R,NVMe,PASSED,40,1452,955,70,0,100,5673,8931,,,,,,0,0,0,нет
+2026-12-03 15:22,PC,Linux,/dev/nvme0 (nvme),Samsung SSD 980 PRO 1TB,S5GXNF0T313659R,NVMe,PASSED,40,1452,955,70,0,100,5673,8931,,,,,,0,0,0,нет
